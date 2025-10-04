@@ -66,8 +66,8 @@ public class ImmutableTypesMapper extends MapperWrapper {
     }
 
     public boolean isReferenceable(final Class type) {
-        if (unreferenceableTypes.contains(type)) {
-            return false;
+        if (immutableTypes.contains(type)) {
+            return !unreferenceableTypes.contains(type);
         } else {
             return super.isReferenceable(type);
         }
