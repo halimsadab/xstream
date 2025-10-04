@@ -191,6 +191,11 @@
         </exclusion>
       </exclusions>
     </dependency>
+      <dependency>
+          <groupId>io.github.x-stream</groupId>
+          <artifactId>mxparser</artifactId>
+          <version>1.2.1</version>
+      </dependency>
   </dependencies>
 
   <build>
